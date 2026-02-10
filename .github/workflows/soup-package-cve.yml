@@ -1,0 +1,9 @@
+name: SOUP - CVE Report
+
+on:
+  workflow_dispatch:
+
+jobs:
+  soups:
+    uses: QuickBirdEng/workflows/.github/workflows/soup-packages-cve-check.yml@main
+    secrets: inherit
